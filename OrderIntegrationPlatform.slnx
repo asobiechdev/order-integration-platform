@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OrderIntegration.Api/OrderIntegration.Api.csproj" />
+  <Project Path="OrderIntegration.Shared/OrderIntegration.Shared.csproj" />
+  <Project Path="OrderIntegration.Worker/OrderIntegration.Worker.csproj" />
+</Solution>
